@@ -1,0 +1,24 @@
+Hey! I finished the CSS 3D clickable flip cards task and packaged everything.
+
+How to run it locally:
+1. Unzip the project.
+2. Open a terminal in the project folder.
+3. Run: python3 -m http.server 4173
+4. Open: http://127.0.0.1:4173/task1.html
+
+How to make a Pull Request:
+1. Fork the repository on GitHub (if needed).
+2. Clone your fork and copy these project files into it.
+3. Create a new branch:
+   git checkout -b feature/flip-cards-product-design
+4. Commit your changes:
+   git add .
+   git commit -m "Create product-themed 3D clickable flip cards"
+5. Push branch:
+   git push origin feature/flip-cards-product-design
+6. Open your fork on GitHub and click "Compare & pull request".
+7. Add title/description and submit the PR.
+
+Note:
+- task1.scss is the SCSS source.
+- task1.css is compiled CSS used by task1.html.
